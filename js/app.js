@@ -1,13 +1,13 @@
 /* Flaschenpost: Ansichten und Bedienung.
    Anmeldung mit dem Code (seit dem Konto-Umbau, 14.11.2026), Startseite „Nächster Brief“, Fundbuch, Urkunde.
    Die Briefe (Stationen) stehen in js/station.js. */
-import { config as C } from './config.js?v=73';
-import * as S from './speicher.js?v=73';
+import { config as C } from './config.js?v=74';
+import * as S from './speicher.js?v=74';
 const cloud = S.cloud;
-import * as L from './lernzeit.js?v=73';
-import { stationZeigen, gibtStation, bedienen, STATIONEN, ABSCHLUESSE } from './station.js?v=73';
-import { urkundeAnbieten, urkundeTeilen } from './urkunde.js?v=73';
-import { eltern as ELTERN, lehrkraefte as LEHRKRAEFTE } from './daten/erwachsene.js?v=73';
+import * as L from './lernzeit.js?v=74';
+import { stationZeigen, gibtStation, bedienen, STATIONEN, ABSCHLUESSE } from './station.js?v=74';
+import { urkundeAnbieten, urkundeTeilen } from './urkunde.js?v=74';
+import { eltern as ELTERN, lehrkraefte as LEHRKRAEFTE } from './daten/erwachsene.js?v=74';
 
 const app = document.getElementById('app');
 const meldung = document.getElementById('meldung');
